@@ -7,13 +7,13 @@ const PRIVACY_EMAIL = 'wildnomadpk@gmail.com';
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'How Wild Nomad collects, uses, and protects your data — including location, ride history, community content, and waitlist email.',
+    'How Wild Nomad collects, uses, and protects your data — including location, ride history, community content, ads, and waitlist email.',
   alternates: { canonical: '/privacy' },
 };
 
 export default function PrivacyPage() {
   return (
-    <LegalShell title="Privacy Policy" updated="28 October 2026">
+    <LegalShell title="Privacy Policy" updated="30 December 2026">
       <section>
         <p>
           <strong>Effective date:</strong> 6 August 2026
@@ -220,12 +220,54 @@ export default function PrivacyPage() {
           </li>
         </ul>
         <p>
-          We do <strong>not</strong> sell your personal information. We do{' '}
-          <strong>not</strong> use third-party advertising or analytics SDKs in
-          the App at this time.
+          We do <strong>not</strong> sell your personal information.
         </p>
 
-        <h3>2.7 Optional AI trip planner</h3>
+        <h3>2.7 Advertising</h3>
+        <p>
+          The App shows ads through <strong>Google AdMob</strong>. Ads may
+          appear as banners on screens such as Home, Timeline, Community, and
+          place details. We use ads to help keep the App free.
+        </p>
+        <p>To show and measure ads, AdMob may collect or receive:</p>
+        <ul>
+          <li>
+            <strong>Advertising identifier</strong> (Google Advertising ID on
+            Android; Identifier for Advertisers / IDFA on iOS if you allow
+            tracking)
+          </li>
+          <li>
+            <strong>Device and network information</strong> such as device
+            type, operating system, language, IP address, and app version
+          </li>
+          <li>
+            <strong>Ad activity</strong> such as ads shown, taps, and
+            approximate performance
+          </li>
+          <li>
+            <strong>Approximate location</strong> derived from IP address, if
+            Google uses it to serve ads
+          </li>
+        </ul>
+        <p>
+          On iPhone, the App may ask whether you allow tracking. If you choose{' '}
+          <strong>Ask App Not to Track</strong>, ads can still appear, but they
+          are less likely to be personalized. You can change this later in iOS
+          Settings → Privacy &amp; Security → Tracking.
+        </p>
+        <p>
+          Google processes ad data under{' '}
+          <a
+            href="https://policies.google.com/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Google&apos;s Privacy Policy
+          </a>
+          . Ads are not directed at children.
+        </p>
+
+        <h3>2.8 Optional AI trip planner</h3>
         <p>
           If you use the AI itinerary feature (when enabled), the text you type
           and basic context (such as origin, days, budget, vehicle) may be sent
@@ -234,7 +276,7 @@ export default function PrivacyPage() {
           prompt.
         </p>
 
-        <h3>2.8 Information from others</h3>
+        <h3>2.9 Information from others</h3>
         <ul>
           <li>
             Other users may mention you in groups, trips, or posts.
@@ -276,6 +318,10 @@ export default function PrivacyPage() {
           <li>Email you about launch and early access if you joined the waitlist</li>
           <li>Moderate user-generated content and prevent abuse</li>
           <li>Improve reliability and fix bugs</li>
+          <li>
+            Show <strong>ads</strong> through Google AdMob and measure whether
+            those ads are delivered
+          </li>
           <li>Comply with legal obligations</li>
         </ul>
       </section>
@@ -286,7 +332,8 @@ export default function PrivacyPage() {
         <ul>
           <li>
             <strong>Your consent</strong> (location, notifications,
-            camera/photos, optional profile fields, waitlist email)
+            camera/photos, optional profile fields, waitlist email, and iOS
+            tracking permission when you allow it)
           </li>
           <li>
             <strong>Performance of a service</strong> you request (saving a
@@ -294,7 +341,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong>Legitimate interests</strong> (securing the App, preventing
-            fraud, moderating the map)
+            fraud, moderating the map, and showing ads that keep the App free)
           </li>
           <li>
             <strong>Legal obligation</strong> where required
@@ -319,6 +366,19 @@ export default function PrivacyPage() {
           <li>
             <strong>Google</strong> — optional sign-in; email and basic profile
             from Google
+          </li>
+          <li>
+            <strong>Google AdMob</strong> — in-app ads; advertising identifier,
+            device/network information, ad activity, and approximate location
+            from IP address. See{' '}
+            <a
+              href="https://policies.google.com/technologies/ads"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              How Google uses information from sites or apps that use its
+              services
+            </a>
           </li>
           <li>
             <strong>Expo / EAS</strong> — app builds and push delivery; push
@@ -473,6 +533,12 @@ export default function PrivacyPage() {
             <strong>Revoke Google access</strong> in your Google Account
             settings
           </li>
+          <li>
+            <strong>Limit ad tracking</strong> on iPhone with Ask App Not to
+            Track, or in Settings → Privacy &amp; Security → Tracking; on
+            Android, reset or opt out of ads personalization in Google
+            settings
+          </li>
         </ul>
         <p>
           Depending on your country, you may have additional rights (access,
@@ -577,6 +643,9 @@ export default function PrivacyPage() {
             notifications
           </li>
           <li>
+            <strong>Advertising ID</strong> — yes; Google AdMob; ads
+          </li>
+          <li>
             <strong>Other user content</strong> (messages, reports) — yes;
             Supabase; visible per feature; community and moderation
           </li>
@@ -585,8 +654,9 @@ export default function PrivacyPage() {
           Data is <strong>encrypted in transit</strong>. Users can{' '}
           <strong>delete their account in the App</strong>, or request deletion
           by emailing{' '}
-          <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>.{' '}
-          <strong>No advertising SDK. No sale of personal data.</strong>
+          <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>. The App uses{' '}
+          <strong>Google AdMob</strong> for ads. We do{' '}
+          <strong>not</strong> sell personal data.
         </p>
       </section>
 
@@ -602,7 +672,10 @@ export default function PrivacyPage() {
             <strong>App name:</strong> Wild Nomad
           </li>
           <li>
-            <strong>Package name:</strong> com.wildnomad.app
+            <strong>Android package:</strong> com.wildnomad.app
+          </li>
+          <li>
+            <strong>iOS bundle ID:</strong> com.wildnomad.ios
           </li>
         </ul>
       </section>
